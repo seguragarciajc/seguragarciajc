@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pontevedra hoy: tiempo, plan del día y jazz en A Ferrería. Martes 4 de agosto." />
+  <title>Pontevedra Hoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#plan">Ir al plan del día</a>
+
+  <header class="top">
+    <p class="top__mark" aria-hidden="true">Boa Vila</p>
+    <p class="top__date"><time datetime="2026-08-04">Martes 4 de agosto</time></p>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="brand">
+      <div class="hero__media" role="img" aria-label="Casco histórico de Pontevedra bajo cielo atlántico"></div>
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <h1 id="brand" class="brand">Pontevedra Hoy</h1>
+        <p class="hero__lead">Lluvia fina por la mañana. Jazz gratis al anochecer.</p>
+        <div class="hero__actions">
+          <a class="cta" href="#plan">Ver el plan</a>
+          <a class="cta cta--ghost" href="#noche">Concierto 22:30</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="weather" aria-labelledby="weather-title">
+      <h2 id="weather-title">El cielo de hoy</h2>
+      <p class="weather__summary">Cubierto con lluvia débil hasta mediodía; luego rachas y mejora hacia despejado. Máx. 25 °C · Mín. 18 °C · viento flojo del sudoeste.</p>
+      <ol class="weather__bands">
+        <li>
+          <span class="weather__when">Mañana</span>
+          <span class="weather__what">Lluvia débil</span>
+        </li>
+        <li>
+          <span class="weather__when">Tarde</span>
+          <span class="weather__what">Nubes y escasa lluvia</span>
+        </li>
+        <li>
+          <span class="weather__when">Noche</span>
+          <span class="weather__what">Aclara · ideal en la plaza</span>
+        </li>
+      </ol>
+      <p class="source">Fuente: AEMET</p>
+    </section>
+
+    <section id="plan" class="plan" aria-labelledby="plan-title">
+      <h2 id="plan-title">Plan del día</h2>
+      <p class="plan__intro">Seis momentos pensados para lluvia ligera y una noche de festival.</p>
+      <ol class="timeline">
+        <li class="timeline__item" style="--i:0">
+          <time datetime="09:30">09:30</time>
+          <div>
+            <h3>Café y casco</h3>
+            <p>Ferrería → Santa María → Lérez. Paraguas ligero, granito brillante.</p>
+          </div>
+        </li>
+        <li class="timeline__item" style="--i:1">
+          <time datetime="12:30">12:30</time>
+          <div>
+            <h3>Pasacalle Brass Atlantic</h3>
+            <p>Calle animada del Festival de Jazz e Blues. Entrada libre.</p>
+          </div>
+        </li>
+        <li class="timeline__item" style="--i:2">
+          <time datetime="13:30">13:30</time>
+          <div>
+            <h3>Mesa y museo</h3>
+            <p>Comida local y, si sigue lloviendo, Museo de Pontevedra.</p>
+          </div>
+        </li>
+        <li class="timeline__item" style="--i:3">
+          <time datetime="17:00">17:00</time>
+          <div>
+            <h3>Alameda y Burgo</h3>
+            <p>Cuando aclare: paseo por la Alameda y el Puente del Burgo.</p>
+          </div>
+        </li>
+        <li class="timeline__item" style="--i:4">
+          <time datetime="20:00">20:00</time>
+          <div>
+            <h3>Segundo pasacalle</h3>
+            <p>Brass Atlantic otra vez por el centro. Calienta la noche.</p>
+          </div>
+        </li>
+        <li class="timeline__item" style="--i:5">
+          <time datetime="22:30">22:30</time>
+          <div>
+            <h3>Juzz en A Ferrería</h3>
+            <p>Jazz-rock y psicodelia gallega. Concierto gratuito al aire libre.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="noche" class="night" aria-labelledby="night-title">
+      <div class="night__glow" aria-hidden="true"></div>
+      <h2 id="night-title">La noche es de Juzz</h2>
+      <p class="night__lead">XXXII Festival Internacional de Jazz e Blues · Praza da Ferrería · 22:30 · gratis</p>
+      <p class="night__body">Órgano Hammond, flauta y ecos de los setenta. Una formación gallega para cerrar el martes cuando el cielo ya ha soltado el agua.</p>
+    </section>
+
+    <section class="ahead" aria-labelledby="ahead-title">
+      <h2 id="ahead-title">Lo que viene</h2>
+      <p class="ahead__lead">Agosto en Pontevedra no para.</p>
+      <ul class="ahead__list">
+        <li>
+          <span class="ahead__when">3–7 ago</span>
+          <span class="ahead__what">Jazz &amp; Blues · Ferrería (hoy: Juzz)</span>
+        </li>
+        <li>
+          <span class="ahead__when">7–17 ago</span>
+          <span class="ahead__what">Festas da Peregrina · conciertos y calle</span>
+        </li>
+        <li>
+          <span class="ahead__when">12 ago</span>
+          <span class="ahead__what">Eclipse solar casi total · 19:33–21:23</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Pontevedra Hoy</strong> · plan vivo para la Boa Vila</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
